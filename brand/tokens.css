@@ -1,0 +1,101 @@
+/* RIVICO brand tokens: Glacier and Basalt.
+   Light is the default. Dark applies when the system asks for it,
+   or when <html data-theme="dark"> is set. data-theme="light" forces light.
+   Keep the two dark blocks identical. */
+:root {
+  color-scheme: light;
+  --rivico-glacier: #CFE4EE;
+  --rivico-basalt: #22282C;
+  --rivico-crater: #2A779E;
+  --rivico-ice: #F0F7FA;
+  --rivico-white: #FFFFFF;
+  --rivico-crater-deep: #1F5F80;
+  --rivico-crater-bright: #6DB8DA;
+  --rivico-frost: #E4F1F7;
+  --rivico-night: #14191C;
+
+  --bg: #FFFFFF;
+  --bg-subtle: #F0F7FA;
+  --bg-brand: #CFE4EE;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --text: #22282C;
+  --text-muted: #55636B;
+  --text-on-brand: #22282C;
+  --border: #C9D8DF;
+  --border-strong: #6F818A;
+  --primary: #22282C;
+  --primary-hover: #3A444A;
+  --on-primary: #FFFFFF;
+  --accent: #2A779E;
+  --accent-hover: #1F5F80;
+  --on-accent: #FFFFFF;
+  --link: #1F5F80;
+  --focus-ring: #2A779E;
+  --success: #1E7A4C;
+  --warning: #8A5A00;
+  --danger: #B3261E;
+  --logo-main: #22282C;
+  --logo-accent: #2A779E;
+
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #14191C;
+    --bg-subtle: #1C2226;
+    --bg-brand: #1D3A48;
+    --surface: #1C2226;
+    --surface-raised: #262D32;
+    --text: #E4F1F7;
+    --text-muted: #A3B3BB;
+    --text-on-brand: #E4F1F7;
+    --border: #36424A;
+    --border-strong: #7D8F99;
+    --primary: #CFE4EE;
+    --primary-hover: #E4F1F7;
+    --on-primary: #14191C;
+    --accent: #6DB8DA;
+    --accent-hover: #8FCBE6;
+    --on-accent: #14191C;
+    --link: #8FCBE6;
+    --focus-ring: #6DB8DA;
+    --success: #6FCF9B;
+    --warning: #F0C060;
+    --danger: #FF9A91;
+    --logo-main: #E4F1F7;
+    --logo-accent: #6DB8DA;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14191C;
+  --bg-subtle: #1C2226;
+  --bg-brand: #1D3A48;
+  --surface: #1C2226;
+  --surface-raised: #262D32;
+  --text: #E4F1F7;
+  --text-muted: #A3B3BB;
+  --text-on-brand: #E4F1F7;
+  --border: #36424A;
+  --border-strong: #7D8F99;
+  --primary: #CFE4EE;
+  --primary-hover: #E4F1F7;
+  --on-primary: #14191C;
+  --accent: #6DB8DA;
+  --accent-hover: #8FCBE6;
+  --on-accent: #14191C;
+  --link: #8FCBE6;
+  --focus-ring: #6DB8DA;
+  --success: #6FCF9B;
+  --warning: #F0C060;
+  --danger: #FF9A91;
+  --logo-main: #E4F1F7;
+  --logo-accent: #6DB8DA;
+}
